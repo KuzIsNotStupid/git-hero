@@ -1,0 +1,1 @@
+Эта строка добавлена в ветке feature/new-button-design.
